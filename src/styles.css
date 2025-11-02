@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+:root {
+  --card-width: 720px;
+  --muted: #6b6b6b;
+  --accent: #f16a67;
+  --bg: #f7f7f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--bg);
+  margin: 0;
+  padding: 36px;
+  display: flex;
+  justify-content: center;
+  color: #222;
+}
+
+.page {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: var(--card-width);
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(10, 10, 20, 0.08);
+  overflow: hidden;
+  border: 6px solid rgba(255, 255, 255, 0.8);
+}
+
+/* header */
+.card-header {
+  background: var(--accent);
+  padding: 18px 28px;
+  color: white;
+  display: flex;
+  align-items: center;
+  height: 64px;
+}
+.logo {
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+
+/* body */
+.card-body {
+  padding: 22px 26px;
+}
+
+.entry {
+  display: flex;
+  gap: 22px;
+  align-items: flex-start;
+  padding: 12px 0;
+}
+
+.entry-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.entry-right {
+  flex: 1;
+}
+
+.entry-meta {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.pin {
+  font-size: 14px;
+}
+
+.country {
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.maps {
+  margin-left: auto;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.45);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* title & text */
+.title {
+  margin: 0;
+  font-size: 22px;
+  margin-top: 4px;
+  color: #111;
+}
+
+.dates {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 6px;
+  margin-bottom: 8px;
+}
+
+.desc {
+  margin: 0;
+  color: #444;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.divider {
+  border: 0;
+  height: 1px;
+  background: #efefef;
+  margin: 14px 0;
+}
